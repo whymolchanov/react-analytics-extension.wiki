@@ -6,6 +6,4 @@
 
 Ссылка на примеры расширений: https://github.com/orbitbot/chrome-extensions-examples Из документации ничего не понял. 
 
-||под VPN|без VPN|
-|пользак на стаффе|✅|✅|
-|пользак не на стаффе|✅|🛑|
+Как правильно оформлять Open Source Project https://habr.com/ru/post/341166/
